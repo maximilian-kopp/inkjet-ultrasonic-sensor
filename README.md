@@ -2,22 +2,19 @@
 
 **Piezoelectric sensors for spacecraft and aerospace SHM applications**
 
-[![Patent application](https://img.shields.io/badge/U.S._Provisional_App.-63%2F775%2C901-green)]()
-<!-- TODO: add verified Google Patents or USPTO public document URL if/when this provisional or a later nonprovisional is published. No public page was found as of 2026-11-10. -->
-[![Navy Award](https://img.shields.io/badge/U.S._Navy-Environmental_Science_Award-blue)]()
-[![Air Force](https://img.shields.io/badge/U.S._Air_Force-STEM_Recognition-blue)]()
+[![Status](https://img.shields.io/badge/Manuscript-under_review_(Meas._Sci._Technol.)-lightgrey)]()
 
 ## Overview
 
-This project develops **inkjet-printed piezoelectric ultrasonic sensors** for laboratory-stage structural health monitoring (SHM) of aerospace structures, with plate and tank experiments and COMSOL simulations described in the author’s manuscript. Sensors are fabricated by inkjet printing silver-nanoparticle electrodes onto polymer films, including PVDF for the piezoelectric devices.
+This project develops **inkjet-printed piezoelectric ultrasonic sensors** for laboratory-stage structural health monitoring (SHM) of aerospace structures, with plate and tank experiments and COMSOL simulations described in the author's manuscript. Sensors are fabricated by inkjet printing silver-nanoparticle electrodes onto polymer films, including PVDF for the piezoelectric devices.
 
 ## Key Results
 
-Numbers below are taken from the author’s manuscript, *Inkjet-Printed Piezoelectric Nanomaterial Arrays for Autonomous Structural Health Monitoring in Spacecraft and Deep-Space Exploration*. The work is at the laboratory stage.
+Numbers below are taken from the author's manuscript, *Inkjet-Printed Piezoelectric Nanomaterial Arrays for Autonomous Structural Health Monitoring in Spacecraft and Deep-Space Exploration*. The work is at the laboratory stage.
 
 ### Plate localization experiments (§VI)
 
-An 8×12 in aluminum plate, 1.5 in thick, with a hole at the center, was tested at 60 kHz. In the first attempt the manuscript reports Source (0, 0), Sensor1 (−6, −4), Sensor2 (6, −4), delays Δt₁ = 80.2 μs, Δt₂ = 13.9 μs, Δt₃ = 13.9 μs, and S₁ = S₂ = 7.2 in, yielding a stated defect position of (−0.02, −4.01) in versus an actual position of (0, −4) in, “a measurement error of only 0.3%.”
+An 8×12 in aluminum plate, 1.5 in thick, with a hole at the center, was tested at 60 kHz. In the first attempt the manuscript reports Source (0, 0), Sensor1 (−6, −4), Sensor2 (6, −4), delays Δt₁ = 80.2 μs, Δt₂ = 13.9 μs, Δt₃ = 13.9 μs, and S₁ = S₂ = 7.2 in, yielding a stated defect position of (−0.02, −4.01) in versus an actual position of (0, −4) in, "a measurement error of only 0.3%."
 
 Table 4 of the manuscript lists three further trials (coordinates in inches, delays in microseconds):
 
@@ -44,7 +41,7 @@ Table 3 lists commercial ultrasonic probes at 0.9–2 in, 0.5–0.6 lb, and $900
 
 A 55-gallon tank (23 in diameter, 34 in height) was also tested. The manuscript reports a measured defect position of (θ = 0.043, Y = 0.5 in) versus an actual site of (θ = 0, Y = 0.5 in).
 
-The manuscript abstract states approximately 1% localization error and that the printed sensors outperform commercial ultrasonic sensors by 38% in sensitivity. The conclusion repeats approximately 38% higher sensitivity compared with commercial ultrasonic or triboelectric sensors, and approximately 1% localization error. Fabrication is by inkjet printing (Epson R230; Mitsubishi Paper Mills silver nanoparticle ink) on polymer substrates including PVDF.
+The manuscript abstract states approximately 1% localization error. The conclusion repeats the ~1% localization error. Fabrication is by inkjet printing (Epson R230; Mitsubishi Paper Mills silver nanoparticle ink) on polymer substrates including PVDF.
 
 ### Simulation (§V.A)
 
@@ -69,7 +66,7 @@ Piezoelectric ultrasonic transducers generate and receive guided Lamb waves that
 
 ## Figures
 
-Photographs and figures below are from [maxkopptech.com/space-monitoring](https://maxkopptech.com/space-monitoring/) unless noted. Captions describe only what is visible. Concept stills are labeled as illustrations. The 200 g plot is a printed pressure-sensor trace as labeled on the figure; it is not a plot of the ~1% localization or 38% sensitivity figures stated above.
+Photographs and figures below are from [maxkopptech.com/space-monitoring](https://maxkopptech.com/space-monitoring/) unless noted. Captions describe only what is visible. Concept stills are labeled as illustrations. The 200 g plot is a printed pressure-sensor trace as labeled on the figure; it is not a plot of the ~1% localization result stated above.
 
 ![Printed sensors on a drum wall, wired to an oscilloscope](figures/lab-sensors-on-drum-wall.jpg)
 
@@ -89,15 +86,15 @@ Photographs and figures below are from [maxkopptech.com/space-monitoring](https:
 
 ![JSHS talk on inkjet-printed ultrasonic sensors](figures/jshs-talk-inkjet-ultrasonic-sensors.jpg)
 
-*Photograph of Maximilian B. Kopp presenting a talk titled “Inkjet-Printed, Deployable Ultrasonic Sensors for Real-Time Structural Health Monitoring in Deep-Space Missions,” with JSHS and Temple University College of Science and Technology marks on the slide. From the maxkopptech.com media library.*
+*Photograph of Maximilian B. Kopp presenting a talk titled "Inkjet-Printed, Deployable Ultrasonic Sensors for Real-Time Structural Health Monitoring in Deep-Space Missions," with JSHS and Temple University College of Science and Technology marks on the slide. From the maxkopptech.com media library.*
 
 ![Printed pressure-sensor figure with 200 g resistance trace](figures/printed-pressure-sensor-response-200g.jpg)
 
-*Figure from the site labeled “Figure 2 Structure of the fully printed pressure sensor components,” with a resistance (kΩ) versus time (s) trace marked “200 g,” plus a render of a flexible sheet of gold electrode patterns. This figure shows a printed pressure-sensor response under 200 g; it does not itself display the ~1% localization or 38% sensitivity figures.*
+*Figure from the site labeled "Figure 2 Structure of the fully printed pressure sensor components," with a resistance (kΩ) versus time (s) trace marked "200 g," plus a render of a flexible sheet of gold electrode patterns. This figure shows a printed pressure-sensor response under 200 g; it does not itself display the ~1% localization result.*
 
 ![Illustration of a proposed on-orbit printer kit](figures/concept-on-orbit-printer-kit-illustration.jpg)
 
-*Illustration (3D concept still) of a proposed on-orbit inkjet-printing kit, labeled on the image: piezoelectric film, nanoparticle ink, inkjet printer, “Electronic Clipper,” and cable.*
+*Illustration (3D concept still) of a proposed on-orbit inkjet-printing kit, labeled on the image: piezoelectric film, nanoparticle ink, inkjet printer, "Electronic Clipper," and cable.*
 
 ![Illustration of localization rings on a spacecraft model](figures/concept-spacecraft-localization-illustration.jpg)
 
@@ -105,7 +102,7 @@ Photographs and figures below are from [maxkopptech.com/space-monitoring](https:
 
 ## Figures from the manuscript
 
-The photographs in the previous section are from the author’s site. The figures below are taken from the inkjet SHM manuscript. Equation drawings and a correspondence appendix were not included. Full captions are in [`figures/paper/README.md`](figures/paper/README.md).
+The photographs in the previous section are from the author's site. The figures below are taken from the inkjet SHM manuscript. Equation drawings and a correspondence appendix were not included. Full captions are in [`figures/paper/README.md`](figures/paper/README.md).
 
 *From Kopp, M. B., Inkjet-Printed Piezoelectric Nanomaterial Arrays for Autonomous Structural Health Monitoring in Spacecraft and Deep-Space Exploration (manuscript).*
 
@@ -134,16 +131,15 @@ The photographs in the previous section are from the author’s site. The figure
 *Manuscript Figure 16 (application graphic): Concept illustration of printable ultrasonic sensors in aerospace applications. The manuscript also labels a MATLAB-code screenshot as Figure 16.*
 
 
-## Awards & Recognition
+## Patent Applications
 
-- **U.S. Navy Environmental Science Award** (2025)
-- **Air Force Certificate of Achievement** (2025)
-- **W.L. Gore & Associates Engineering First Award** (2025)
-- Presented findings to the **Chief of Naval Research**; commended by ONR and AFRL leadership
+This work is covered by one of three U.S. patent applications (inkjet-printed ultrasonic sensors for structural health monitoring).
 
-## Intellectual Property
+## Limitations
 
-U.S. Provisional Patent Application No. 63/775,901 — *Inkjet-Printed Ultrasonic Sensor for Structural Health Monitoring*
+- Laboratory-stage research. All quantitative results are from bench tests on metal plates and a water tank.
+- Not yet validated on flight hardware or in service conditions; the manuscript is under peer review.
+- Values in this repository are as stated in the cited publications or report. Plots were not digitized.
 
 ## Tools & Technologies
 
@@ -160,7 +156,7 @@ python src/reproduce_inkjet_results.py
 
 The script loads the packaged CSVs and checks:
 
-- Table 3: 1 − 0.1/900 is at least 99%, consistent with the manuscript’s “nearly 99%” cost reduction.
+- Table 3: 1 − 0.1/900 is at least 99%, consistent with the manuscript's "nearly 99%" cost reduction.
 - First-attempt arithmetic: the distance from the stated (−0.02, −4.01) in to the actual (0, −4) in, divided by the stated 7.2 in, rounds to the stated 0.3%.
 
 ## Repository Structure
