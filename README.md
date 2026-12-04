@@ -3,6 +3,8 @@
 **Piezoelectric sensors for spacecraft and aerospace SHM applications**
 
 [![Status](https://img.shields.io/badge/Manuscript-under_review_(Meas._Sci._Technol.)-lightgrey)]()
+[![Navy Award](https://img.shields.io/badge/U.S._Navy-Environmental_Science_Award-blue)]()
+[![Air Force](https://img.shields.io/badge/U.S._Air_Force-STEM_Recognition-blue)]()
 
 ## Overview
 
@@ -130,6 +132,13 @@ The photographs in the previous section are from the author's site. The figures 
 
 *Manuscript Figure 16 (application graphic): Concept illustration of printable ultrasonic sensors in aerospace applications. The manuscript also labels a MATLAB-code screenshot as Figure 16.*
 
+
+## Awards & Recognition
+
+- **U.S. Navy Environmental Science Award** (2025)
+- **Air Force Certificate of Achievement** (2025)
+- **W.L. Gore & Associates Engineering First Award** (2025)
+- Presented findings to the **Chief of Naval Research**; commended by ONR and AFRL leadership
 
 ## Patent Applications
 
