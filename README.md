@@ -126,7 +126,7 @@ The photographs in the previous section are from the author's site. The figures 
 
 ![Plate defect localization setup, current manuscript Figure 6](figures/paper/fig10-plate-defect-localization-setup.jpg)
 
-*Manuscript Figure 6: Multi-sensor measurement setup for defect localization: printed PVDF sensors attached to the aluminium plate, the ultrasonic source and the oscilloscope. File: `fig10-plate-defect-localization-setup.jpg`. The current manuscript crops this figure to the setup panel; the file in this repository may still show a wider frame.*
+*Manuscript Figure 6: Multi-sensor measurement setup for defect localization: printed PVDF sensors attached to the aluminium plate, the ultrasonic source and the oscilloscope. File: `fig10-plate-defect-localization-setup.jpg`. Cropped to the setup panel, as in the manuscript.*
 
 ![Tank test setup, current manuscript Figure 7](figures/paper/fig14-tank-test-setup.jpg)
 
