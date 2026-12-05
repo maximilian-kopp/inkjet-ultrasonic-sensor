@@ -1,8 +1,12 @@
-# Source: manuscript section IV, table of the acoustic impedance of common materials in aerospace applications.
-# These are reference values printed in the manuscript, not measurements from the printed sensors.
-material,density_kg_per_m3,acoustic_impedance_kg_per_m_s,notes
-Aluminum,2.7e3,1.59e7,
-Titanium alloy,4.5e3,4.23e7,
-Iron,7.9e3,4.50e7,
-Steel,7.9e3,4.53e7,
-Copper,8.9e3,4.18e7,
+# Source: current manuscript, Table 1 (§2.2). Representative densities, longitudinal
+# wave velocities and characteristic acoustic impedances (Z = ρ cL) of common
+# structural materials and air. Values are typical handbook values; impedances
+# are computed from the listed ρ and cL. These are reference values, not
+# measurements from the printed sensors.
+material,density_kg_m3,cL_m_s,Z_kg_m2_s,notes
+Aluminium,2.70e3,6320,1.71e7,Table 1
+Titanium alloy (Ti-6Al-4V),4.43e3,6100,2.70e7,Table 1
+Iron,7.87e3,5900,4.64e7,Table 1
+Steel (mild),7.85e3,5900,4.63e7,Table 1
+Copper,8.93e3,4660,4.16e7,Table 1
+Air (20 °C),1.21,343,4.15e2,Table 1

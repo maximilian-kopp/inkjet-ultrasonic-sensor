@@ -1,3 +1,10 @@
+# SUPERSEDED — not in the current manuscript.
+# These values are from an earlier draft. They are kept so this file is not
+# deleted, but they are not claims of the current manuscript (Kopp, under
+# review at Meas. Sci. Technol., MST v1, 30 Nov 2026):
+# "Desktop-inkjet-printed PVDF receivers for ultrasonic time-of-flight
+# defect localization on metal plates and curved walls."
+# Do not cite these numbers as current results.
 # Source: manuscript section VI, first plate attempt (prose immediately before Figure 12), not Table 4.
 # Source (0, 0), Sensor1 (-6, -4), Sensor2 (6, -4), in a coordinate system with the origin at the center of the longer edge of an 8 x 12 in plate.
 # The manuscript states that substituting dt1=80.2 us, dt2=13.9 us, dt3=13.9 us, and S1=S2=7.2 in yields Xd=-0.02 in, Yd=-4.01 in, compared with an actual value of Xd=0 in, Yd=-4 in, a measurement error of only 0.3%.

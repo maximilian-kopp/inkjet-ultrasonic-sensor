@@ -1,17 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite the repository."
-title: "Inkjet-printed PVDF ultrasonic receivers: data, geometry tools and notes"
+title: "Desktop-inkjet-printed PVDF receivers for ultrasonic time-of-flight defect localization on metal plates and curved walls"
 authors:
   - family-names: Kopp
     given-names: Maximilian B.
     orcid: "https://orcid.org/0009-0008-6431-8137"
     affiliation: Rice University
 repository-code: "https://github.com/maximilian-kopp/inkjet-ultrasonic-sensor"
-abstract: "Data tables, a time-of-flight localization geometry solver, a circuit model of a printed PVDF element, and research notes for inkjet-printed ultrasonic receivers for structural health monitoring (laboratory stage)."
+abstract: "Data tables, a time-of-flight localization geometry solver, a circuit model of a printed PVDF element, and research notes for inkjet-printed ultrasonic receivers (laboratory stage). The accompanying manuscript is under review at Measurement Science and Technology."
 keywords:
   - inkjet printing
   - PVDF
-  - ultrasonic testing
+  - ultrasonic receivers
+  - guided waves
+  - time-of-flight localization
   - structural health monitoring
-  - Lamb waves
+  - conformal sensors
 license: MIT

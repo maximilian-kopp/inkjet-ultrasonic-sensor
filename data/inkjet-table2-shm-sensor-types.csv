@@ -1,3 +1,10 @@
+# SUPERSEDED — not in the current manuscript.
+# These values are from an earlier draft. They are kept so this file is not
+# deleted, but they are not claims of the current manuscript (Kopp, under
+# review at Meas. Sci. Technol., MST v1, 30 Nov 2026):
+# "Desktop-inkjet-printed PVDF receivers for ultrasonic time-of-flight
+# defect localization on metal plates and curved walls."
+# Do not cite these numbers as current results.
 # Source: manuscript TABLE 2: COMPARISON OF STRUCTURAL HEALTH MONITORING (SHM) SENSOR TYPES.
 # Qualitative comparison as printed; not a table of measured values from this work.
 sensor_type,sensitivity,cost,ease_of_installation,scalability,defect_localization_accuracy

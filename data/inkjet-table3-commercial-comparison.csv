@@ -1,3 +1,10 @@
+# SUPERSEDED — not in the current manuscript.
+# These values are from an earlier draft. They are kept so this file is not
+# deleted, but they are not claims of the current manuscript (Kopp, under
+# review at Meas. Sci. Technol., MST v1, 30 Nov 2026):
+# "Desktop-inkjet-printed PVDF receivers for ultrasonic time-of-flight
+# defect localization on metal plates and curved walls."
+# Do not cite these numbers as current results.
 # Source: manuscript TABLE 3. A COMPARASION BETWEEN ULTRASONIC SENSORS (in section V; the surrounding prose also refers to it as Table 2).
 # Size, weight, and price as printed. This work is the author's printed sensor array.
 brand_model,size_in,weight_lb,scale,price_usd

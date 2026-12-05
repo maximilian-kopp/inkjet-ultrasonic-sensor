@@ -1,3 +1,18 @@
+# SUPERSEDED — not in the current manuscript.
+# These values are from an earlier draft. They are kept so this file is not
+# deleted, but they are not claims of the current manuscript (Kopp, under
+# review at Meas. Sci. Technol., MST v1, 30 Nov 2026):
+# "Desktop-inkjet-printed PVDF receivers for ultrasonic time-of-flight
+# defect localization on metal plates and curved walls."
+# Do not cite these numbers as current results.
+# Of the rows below, only the delay values 102, 120 and 128 µs still
+# appear in the current manuscript (§4.3 / Figure 11), as annotated
+# delays that illustrate echo acquisition on the tank wall. The
+# current manuscript does not report a tank defect position, a 38%
+# sensitivity claim, a 99% cost reduction, a sub-1% claim, or any
+# NASA-STD-7001 / thermal-vacuum / ±5 cm result. The interpretive
+# notes on the 102/120/128 µs delays (early-stage / moderate /
+# advanced defect growth) are also not in the current manuscript.
 # Source: manuscript section VI (tank experiment and later paragraphs) and the conclusion.
 # Caption delays under Figure 15 are printed in the manuscript prose immediately after that figure.
 quantity,value,unit,section,notes

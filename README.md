@@ -1,6 +1,6 @@
 # Inkjet-Printed Ultrasonic Sensor for Structural Health Monitoring
 
-**Piezoelectric sensors for spacecraft and aerospace SHM applications**
+**Printed PVDF receivers for ultrasonic time-of-flight defect localization**
 
 [![Status](https://img.shields.io/badge/Manuscript-under_review_(Meas._Sci._Technol.)-lightgrey)]()
 [![Navy Award](https://img.shields.io/badge/U.S._Navy-Environmental_Science_Award-blue)]()
@@ -8,7 +8,7 @@
 
 ## Overview
 
-This project develops **inkjet-printed piezoelectric ultrasonic sensors** for laboratory-stage structural health monitoring (SHM) of aerospace structures, with plate and tank experiments and COMSOL simulations described in the author's manuscript. Sensors are fabricated by inkjet printing silver-nanoparticle electrodes onto polymer films, including PVDF for the piezoelectric devices.
+This project develops flexible ultrasonic receivers by printing silver-nanoparticle electrodes onto commercial poly(vinylidene fluoride) (PVDF) film with an unmodified consumer desktop inkjet printer. The receivers were evaluated in a time-of-flight measurement on metal structures, as described in the author's manuscript (under review at *Measurement Science and Technology*). The work is at the laboratory stage. Only the electrodes are printed; the PVDF film was used as supplied.
 
 ## Where to start
 
@@ -21,59 +21,58 @@ This project develops **inkjet-printed piezoelectric ultrasonic sensors** for la
 
 ## Key Results
 
-Numbers below are taken from the author's manuscript, *Inkjet-Printed Piezoelectric Nanomaterial Arrays for Autonomous Structural Health Monitoring in Spacecraft and Deep-Space Exploration*. The work is at the laboratory stage.
+Numbers below are taken from the author's current manuscript, *Desktop-inkjet-printed PVDF receivers for ultrasonic time-of-flight defect localization on metal plates and curved walls* (under review, *Meas. Sci. Technol.*).
 
-### Plate localization experiments (§VI)
+### Plate localization experiments (§4.2, Table 2)
 
-An 8×12 in aluminum plate, 1.5 in thick, with a hole at the center, was tested at 60 kHz. In the first attempt the manuscript reports Source (0, 0), Sensor1 (−6, −4), Sensor2 (6, −4), delays Δt₁ = 80.2 μs, Δt₂ = 13.9 μs, Δt₃ = 13.9 μs, and S₁ = S₂ = 7.2 in, yielding a stated defect position of (−0.02, −4.01) in versus an actual position of (0, −4) in, "a measurement error of only 0.3%."
+Localization tests used an aluminium plate 203.2 mm × 304.8 mm (8 in × 12 in) with a drilled hole at its nominal centre (0, −101.6) mm. A commercial 60 kHz ultrasonic transmitter was placed near one long edge, printed PVDF receivers were placed at the plate edges, and a digital oscilloscope recorded the source and receiver channels. The wave speed was taken as a nominal 5000 m s<sup>−1</sup>. The source emitted a pulse of approximately 33 µs.
 
-Table 4 of the manuscript lists three further trials (coordinates in inches, delays in microseconds):
+From one pulse–echo delay and two scattered-echo delays per layout, a least-squares time-of-flight estimate placed the hole 1.31 mm and 1.44 mm from its nominal centre in two plate layouts, approximately 1 % of the 101.6 mm source–hole distance (~1%), with root-mean-square delay residuals of 0.07–0.10 µs:
 
-| Trial | Source | Δt_S (μs) | Sensor1 | Δt₁ (μs) | Sensor2 | Δt₂ (μs) | Xd | Yd | Error |
-|-------|--------|-----------|---------|----------|---------|----------|------|------|-------|
-| 1 | (0, 0) | 40.1 | (0, −8) | 0.13 | (6, −4) | 13.8 | 0.02 | −4.02 | 0.5% |
-| 2 | (6, 0) | 71.9 | (0, −8) | 5.33 | (6, −4) | 25.8 | 0.01 | 4.04 | 1.0% |
-| 3 | (6, 0) | 72.2 | (−6, −8) | 0.08 | (6, −4) | 26.1 | −0.03 | −4.05 | 1.3% |
+| Layout | Fitted position (mm) | Distance from nominal centre | RMS residual |
+|--------|----------------------|------------------------------|--------------|
+| A | (−1.00, −100.75) | 1.31 mm | 0.10 µs |
+| 1 | (0.50, −100.25) | 1.44 mm | 0.07 µs |
 
-The manuscript text also describes the relative error as about 1% and as ~1%. The printed Table 4 errors are 0.5%, 1.0%, and 1.3%.
+Coordinates are as reported (rounded); the distances were calculated before rounding. One of these fits (layout A) uses a delay annotation that could not be checked against its time axis. In layouts 2 and 3, one receiver delay was inconsistent with the recorded geometry (Sensor 2 recorded 25.80 and 26.10 µs versus a predicted 46.79 µs, a discrepancy of approximately 21 µs). Those two layouts were excluded from the position estimates.
 
-### Sensor responses and comparison (§V)
+Recorded geometries and delays, and model predictions at the nominal hole centre, are given in Table 2 of the manuscript and in [`data/inkjet-table2-plate-localization.csv`](data/inkjet-table2-plate-localization.csv).
+
+### Sensor responses (§4.1)
 
 | Quantity | Value | Source |
 |----------|-------|--------|
-| Triboelectric voltage amplitudes | typically 0.1–1.7 V | §V Evaluation |
-| PVDF piezoelectric maximum voltage | ~0.25 V | §V Evaluation |
-| PDMS/PI triboelectric FFT peak | 58.0 kHz | §V / Figure 9 |
-| PVDF piezoelectric FFT peak | 59.9 kHz | §V / Figure 9 |
-| Excitation frequency | 60 kHz | §V and §VI |
-| Printed sensor size / weight / price | 0.4 in, 0.005 lb, $0.1 (sensor array) | Table 3 |
+| PVDF piezoelectric output | up to approximately 0.25 V | §4.1 / Figure 8 |
+| PDMS/PI triboelectric FFT peak | 58.0 kHz | §4.1 / Figure 9 |
+| PVDF piezoelectric FFT peak | 59.9 kHz | abstract and §4.1 / Figure 9 |
+| Excitation frequency | 60 kHz | §3.3, §4.1 |
+| Printed sensor size | approximately 10 mm (0.4 in) across | §3.1 |
 
-Table 3 lists commercial ultrasonic probes at 0.9–2 in, 0.5–0.6 lb, and $900–$1,400. The manuscript states that this approach reduces deployment costs by 99% (conclusion: nearly 99%).
+Printed triboelectric sensors (PDMS/PI, PDMS/PET, and PET/PI) were tested for comparison. PVDF receivers were selected for localization because the direct arrival and echo were easier to distinguish in the recorded waveforms. These voltages describe the response under the test conditions and depend on excitation, coupling and sensor position.
 
-A 55-gallon tank (23 in diameter, 34 in height) was also tested. The manuscript reports a measured defect position of (θ = 0.043, Y = 0.5 in) versus an actual site of (θ = 0, Y = 0.5 in).
+### Curved tank demonstration (§4.3)
 
-The manuscript abstract states approximately 1% localization error. The conclusion repeats the ~1% localization error. Fabrication is by inkjet printing (Epson R230; Mitsubishi Paper Mills silver nanoparticle ink) on polymer substrates including PVDF.
+The same receivers recorded echoes on the inner wall of a cylindrical metal tank about 584 mm (23 in) in diameter and 864 mm (34 in) high (a 55-gallon tank). The plotted annotations indicate nominal delays of 102 µs at the source and 120 and 128 µs at the receivers. The traces illustrate echo acquisition on the curved wall. The current manuscript does not report a quantified defect position on the tank.
 
-### Simulation (§V.A)
+### Finite-element simulation (§4.4)
 
-A titanium-alloy cylindrical tube, 10 in in diameter and 31.5 in high, with a 0.2 in defect, was modeled in COMSOL. A 60 kHz Gaussian pulse of 16.7 μs was applied. The manuscript states that wavefront interference at t = 175 μs localized defects within ±0.02 in.
+A transient finite-element simulation in COMSOL Multiphysics illustrates scattering in a cylindrical geometry. The model tube was 254 mm in diameter and 800.1 mm high with a 5.08 mm hole, assigned titanium-alloy material properties and meshed at 0.127 mm resolution. The input was a Gaussian pulse with a centre frequency of 60 kHz and a duration of 16.7 µs. The model is treated as a qualitative illustration of scattering.
 
-## Technology
+### Comparison with published sensors (Table 3)
 
-### Sensing Principle
-Piezoelectric ultrasonic transducers generate and receive guided Lamb waves that propagate through structural materials. Changes in wave characteristics (amplitude, time-of-flight, frequency content) indicate the presence and location of structural damage.
+Table 3 of the manuscript places the printed receivers alongside published printed, sprayed and conformal ultrasonic sensors for structural health monitoring. The present receivers print only the electrodes, on a commercial PVDF film, with a consumer desktop printer. The entry for this work reports a 60 kHz operating frequency (peak 59.9 kHz), a hole located 1.31 and 1.44 mm from the nominal centre (~1 % of the source–hole distance), and curved-wall echoes.
 
-### Innovation
-- **Inkjet-printed fabrication** enables conformal sensor arrays on complex geometries
-- **Nanomaterial-based piezoelectric inks** optimized for ultrasonic frequency response
-- **Signal processing algorithms** for automated damage detection and localization
+### Limitations (§4.6)
 
-### Methods summary (from the manuscript)
+The localization figures are conditional on the nominal wave speed of 5000 m s<sup>−1</sup>; the propagating mode and its group velocity were not measured independently. Changing the assumed speed by ±5 % moves the layout A and 1 estimates by 3.8–6.4 mm. The pulse–echo delays of layouts 2 and 3 correspond to 5.07–5.09 mm µs<sup>−1</sup> at the nominal hole position. Each configuration was measured once and the delays were read manually; layouts that share a source position (A and 1, 2 and 3) gave pulse–echo delays that differ by 0.1 and 0.3 µs. The approximately 33 µs source pulse is longer than the receiver echo delays, so the direct and scattered arrivals overlap. No calibrated reference transducer was tested under the same conditions, so the output voltages do not establish receiver sensitivity, and durability and environmental performance were not examined.
 
-- Electrodes were inkjet-printed with an Epson R230 household printer and Mitsubishi Paper Mills silver nanoparticle ink, on polymer films. Piezoelectric devices used a PVDF dielectric; triboelectric devices used stacked pairs such as PDMS/PI, PDMS/PET, and PET/PI.
-- Frequency-response tests were performed on an aluminum plate at 60 kHz, with the printed sensor 0.5 in from the source and a Hantek DOS1104 oscilloscope for acquisition. A coupling layer was used to reduce the air-gap impedance.
-- Defect localization was measured on an 8×12 in, 1.5 in thick aluminum plate with a central hole, and on the inner wall of a 55-gallon propane tank (23 in diameter, 34 in height). The speed of sound in aluminum is given as 5000 m/s. A MATLAB routine (Figure 13 and Appendix B) was used to compute defect coordinates from time delays.
-- COMSOL finite-element simulations of a titanium-alloy tube are described in §V.A (10 in diameter, 31.5 in height, 0.2 in defect, 0.005 in mesh, 60 kHz / 16.7 μs pulse).
+## Methods summary (from the manuscript, §3)
+
+- Electrodes were inkjet-printed with an Epson R230 desktop printer and a silver-nanoparticle ink (Mitsubishi Paper Mills) on polymer films. Printed lines were 50–60 µm wide. The ink viscosity and surface tension (12–15 cP and 30–35 mN/m) are compatible with consumer print heads. Many published inkjet-printed sensors rely on research printers costing more than US$40,000; this work used an unmodified household printer.
+- For piezoelectric arrays, electrodes were printed directly on both faces of a commercial PVDF film used as supplied; only the electrodes were printed. For triboelectric arrays, two flexible polymer films were selected from PE, PDMS, PS, PI and PET, and were stacked with the electrodes facing outward.
+- Response tests were performed on an aluminium plate. A commercial 60 kHz ultrasonic transmitter was placed in contact with the plate through a thin layer of ultrasonic couplant, and the printed sensor was attached 12.7 mm (0.5 in) from the source. Voltage signals were recorded with a digital oscilloscope, and spectra were obtained by FFT.
+- Plate localization used the 203.2 mm × 304.8 mm aluminium plate described above. The coordinate origin was at the midpoint of the long edge. Positions were estimated by Gauss–Newton least squares (Appendix A).
+- The curved-wall test used the cylindrical metal tank described above, with printed PVDF sensors taped to the inner wall.
 
 ## Figures
 
@@ -81,11 +80,11 @@ Photographs and figures below are from [maxkopptech.com/space-monitoring](https:
 
 ![Printed sensors on a drum wall, wired to an oscilloscope](figures/lab-sensors-on-drum-wall.jpg)
 
-*Laboratory photograph: printed sensor elements taped to the inner wall of a metal drum and wired to a Hantek oscilloscope.*
+*Laboratory photograph: printed sensor elements taped to the inner wall of a metal drum and wired to an oscilloscope.*
 
 ![Metal plate with printed sensors and oscilloscope](figures/lab-plate-sensors-and-oscilloscope.jpg)
 
-*Laboratory bench: a metal plate with printed electrode pads and a central transducer, wired to a Hantek oscilloscope, with an inkjet printer at the top of the frame.*
+*Laboratory bench: a metal plate with printed electrode pads and a central transducer, wired to an oscilloscope, with an inkjet printer at the top of the frame.*
 
 ![Desktop inkjet printer with refillable cartridges](figures/lab-inkjet-printer-cartridges.jpg)
 
@@ -113,34 +112,29 @@ Photographs and figures below are from [maxkopptech.com/space-monitoring](https:
 
 ## Figures from the manuscript
 
-The photographs in the previous section are from the author's site. The figures below are taken from the inkjet SHM manuscript. Equation drawings and a correspondence appendix were not included. Full captions are in [`figures/paper/README.md`](figures/paper/README.md).
+The photographs in the previous section are from the author's site. The figures below are taken from the inkjet SHM manuscript. File names still use the earlier figure numbers; the captions use the numbering in the current manuscript (Figures 1–14). A full mapping and captions are in [`figures/paper/README.md`](figures/paper/README.md).
 
-*From Kopp, M. B., Inkjet-Printed Piezoelectric Nanomaterial Arrays for Autonomous Structural Health Monitoring in Spacecraft and Deep-Space Exploration (manuscript).*
+*From Kopp, M. B., Desktop-inkjet-printed PVDF receivers for ultrasonic time-of-flight defect localization on metal plates and curved walls (manuscript under review, Meas. Sci. Technol.).*
 
-![COMSOL tube simulation model, manuscript Figure 1](figures/paper/fig01-comsol-tube-simulation-model.jpg)
+![Printed sensor test setup, current manuscript Figure 5](figures/paper/fig07-printed-sensor-test-setup.jpg)
 
-*Manuscript Figure 1: Simulation model of a titanium-alloy cylindrical tube (10 in diameter, 31.5 in height) with a 0.2 in defect, and the 60 kHz, 16.7 μs Gaussian pulse.*
+*Manuscript Figure 5: Test setup for the printed sensors: ultrasonic source and printed sensor on an aluminium plate, with the oscilloscope used for acquisition. File: `fig07-printed-sensor-test-setup.jpg`.*
 
-![Printed sensor test setup, manuscript Figure 7](figures/paper/fig07-printed-sensor-test-setup.jpg)
+![FFT spectra of triboelectric and PVDF sensors, current manuscript Figure 9](figures/paper/fig09-fft-spectra-pdms-pi-and-pvdf.png)
 
-*Manuscript Figure 7: Laboratory test setup for the printed ultrasonic sensors.*
+*Manuscript Figure 9: FFT spectra of (a) a PDMS/PI triboelectric sensor, peak at 58.0 kHz, and (b) a PVDF piezoelectric sensor, peak at 59.9 kHz. Point values were not digitized. File: `fig09-fft-spectra-pdms-pi-and-pvdf.png`.*
 
-![FFT spectra of triboelectric and PVDF sensors, manuscript Figure 9](figures/paper/fig09-fft-spectra-pdms-pi-and-pvdf.png)
+![Plate defect localization setup, current manuscript Figure 6](figures/paper/fig10-plate-defect-localization-setup.jpg)
 
-*Manuscript Figure 9: FFT spectra of (a) a PDMS/PI triboelectric sensor and (b) a PVDF piezoelectric sensor. The text states peaks at 58.0 kHz and 59.9 kHz. Point values were not digitized.*
+*Manuscript Figure 6: Multi-sensor measurement setup for defect localization: printed PVDF sensors attached to the aluminium plate, the ultrasonic source and the oscilloscope. File: `fig10-plate-defect-localization-setup.jpg`. The current manuscript crops this figure to the setup panel; the file in this repository may still show a wider frame.*
 
-![Plate defect localization setup, manuscript Figure 10](figures/paper/fig10-plate-defect-localization-setup.jpg)
+![Tank test setup, current manuscript Figure 7](figures/paper/fig14-tank-test-setup.jpg)
 
-*Manuscript Figure 10: Measurement setup for defect localization on an aluminum plate with printed sensors and an oscilloscope.*
+*Manuscript Figure 7: Curved-wall test on a 55-gallon metal tank, with printed sensors on the inner wall. File: `fig14-tank-test-setup.jpg`.*
 
-![Tank test setup, manuscript Figure 14](figures/paper/fig14-tank-test-setup.jpg)
+![Cylindrical simulation geometry, current manuscript Figure 12](figures/paper/fig01-comsol-tube-simulation-model.jpg)
 
-*Manuscript Figure 14: Test setup on a 55-gallon tank, with printed sensors on the inner wall.*
-
-![Application prospect illustration, manuscript Figure 16](figures/paper/fig16b-application-prospect-illustration.png)
-
-*Manuscript Figure 16 (application graphic): Concept illustration of printable ultrasonic sensors in aerospace applications. The manuscript also labels a MATLAB-code screenshot as Figure 16.*
-
+*Manuscript Figure 12: Cylindrical simulation geometry and input. Tube 254 mm in diameter, 800.1 mm high, with a 5.08 mm hole; Gaussian excitation pulse (60 kHz centre frequency, 16.7 µs duration). File: `fig01-comsol-tube-simulation-model.jpg`.*
 
 ## Awards & Recognition
 
@@ -167,16 +161,16 @@ The two figures below are generated by `src/tof_geometry.py --plot` from an arbi
 
 ## Limitations
 
-- Laboratory-stage research. All quantitative results are from bench tests on metal plates and a water tank.
+- Laboratory-stage research. Quantitative localization results are from bench tests on an aluminium plate; the tank test demonstrates echo acquisition on a curved metal wall.
 - Not yet validated on flight hardware or in service conditions; the manuscript is under peer review.
-- Values in this repository are as stated in the cited publications or report. Plots were not digitized.
+- Values in this repository that are presented as manuscript results follow the current manuscript. Earlier-draft tables that the current manuscript no longer supports are kept in `data/` with a superseded header and should not be cited as current results.
+- Plots were not digitized.
 
 ## Tools & Technologies
 
-- **Simulation:** COMSOL Multiphysics (wave propagation modeling)
-- **Signal Processing:** MATLAB, Python
-- **Fabrication:** Inkjet printing of piezoelectric nanomaterials
-- **Hardware:** Arduino-based data acquisition
+- **Simulation:** COMSOL Multiphysics (wave-propagation illustration)
+- **Signal processing:** MATLAB (Appendix A of the manuscript), Python
+- **Fabrication:** Inkjet printing of silver-nanoparticle electrodes on commercial PVDF film
 
 ## How to reproduce
 
@@ -184,10 +178,10 @@ The two figures below are generated by `src/tof_geometry.py --plot` from an arbi
 python src/reproduce_inkjet_results.py
 ```
 
-The script loads the packaged CSVs and checks:
+The script loads the current-manuscript tables and checks:
 
-- Table 3: 1 − 0.1/900 is at least 99%, consistent with the manuscript's "nearly 99%" cost reduction.
-- First-attempt arithmetic: the distance from the stated (−0.02, −4.01) in to the actual (0, −4) in, divided by the stated 7.2 in, rounds to the stated 0.3%.
+- Table 1: characteristic impedances equal ρ × c<sub>L</sub> at the reported rounding.
+- Table 2: predicted delays at the nominal hole centre, the layout A and 1 least-squares positions (1.31 mm and 1.44 mm from the centre; RMS residuals 0.10 µs and 0.07 µs), and the Sensor 2 inconsistency that excludes layouts 2 and 3.
 
 The worked-example scripts are separate and use no manuscript data:
 
@@ -201,11 +195,11 @@ python -m unittest discover -s tests
 
 ```
 inkjet-ultrasonic-sensor/
-├── data/               # Numbers and tables stated in the manuscript
+├── data/               # Numbers and tables stated in the current manuscript (plus flagged earlier-draft files)
 ├── docs/               # Design notes, localization notes, roadmap
 ├── figures/            # Site photographs, figures/paper/ from the manuscript, figures/derived/ (illustrative)
 ├── src/                # lamb_wave.py, reproduce_inkjet_results.py, tof_geometry.py, printed_element_model.py
-├── tests/              # Unit tests for the worked-example scripts
+├── tests/              # Unit tests for the worked-example scripts and Table 2 checks
 ├── README.md
 ├── requirements.txt
 └── LICENSE
